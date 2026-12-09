@@ -1,16 +1,15 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jiaqi Ding — UNC-Chapel Hill</title>
-<meta name="description" content="Jiaqi Ding is a PhD candidate at UNC-Chapel Hill working on machine learning for physiological and neural signals. On the job market for Research Scientist positions, graduating May 2027.">
-<meta name="google-site-verification" content="zjuoV9uzZ9ofI81hwEVaN-LI-Fvv5ZgoyA4ir1y0Pt4" />
-  
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jiaqi Ding — Machine Learning Researcher | UNC-Chapel Hill</title>
+<meta content="Ph.D. candidate at UNC-Chapel Hill researching machine learning, biological intelligence, human health, and cognitively inspired AI." name="description"/>
+<meta content="zjuoV9uzZ9ofI81hwEVaN-LI-Fvv5ZgoyA4ir1y0Pt4" name="google-site-verification">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
 :root {
   --accent: #2d5a3f;
@@ -52,7 +51,6 @@ a { color: inherit; text-decoration: none; }
 .sidebar-affiliation { font-size: 14px; color: var(--ink-soft); line-height: 1.55; margin-bottom: 4px; }
 .sidebar-affiliation a { color: var(--accent); transition: color 0.2s ease; }
 .sidebar-affiliation a:hover { color: var(--accent-soft); }
-.sidebar-status { display: inline-block; font-size: 12px; font-weight: 500; color: var(--accent); background: var(--accent-pale); border-radius: 5px; padding: 4px 9px; margin: 8px 0 20px; line-height: 1.4; }
 .sidebar-advisor { font-size: 13px; color: var(--ink-mute); line-height: 1.55; margin-bottom: 24px; }
 .sidebar-advisor a { color: var(--accent); border-bottom: 1px solid transparent; transition: border-color 0.2s ease; }
 .sidebar-advisor a:hover { border-bottom-color: var(--accent); }
@@ -107,9 +105,6 @@ a { color: inherit; text-decoration: none; }
 .pub-authors strong { color: var(--ink); font-weight: 600; }
 .pub-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .pub-venue { font-family: var(--serif); font-style: italic; color: var(--ink-mute); font-size: 12.5px; }
-.pub-link { font-size: 12px; color: var(--accent); border-bottom: 1px solid var(--accent-pale); transition: border-color 0.2s ease; }
-.pub-link:hover { border-bottom-color: var(--accent); }
-.pub-tldr { color: var(--ink-soft); font-size: 12.5px; line-height: 1.5; margin-top: 4px; }
 .pub-badge { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); background: var(--accent-pale); padding: 2px 6px; border-radius: 3px; font-weight: 600; }
 
 .timeline { list-style: none; display: flex; flex-direction: column; gap: 14px; }
@@ -156,853 +151,722 @@ a { color: inherit; text-decoration: none; }
   .pub-thumb { width: 100%; height: 110px; }
   .news-item { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* New sections use the original palette, fonts, and spacing. */
+.sidebar-graduation { font-size: 13px; color: var(--ink-mute); margin: 8px 0 20px; }
+.sidebar-opportunities { border-top: 1px solid var(--line); padding: 16px 0; }
+.sidebar-opportunities-title { color: var(--accent); font-size: 14px; font-weight: 500; line-height: 1.5; }
+.sidebar-opportunities-detail { color: var(--ink-soft); font-size: 12.5px; line-height: 1.65; margin-top: 5px; }
+.sidebar-cv { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--accent); }
+.sidebar-cv a:hover { text-decoration: underline; }
+.research-list { display: flex; flex-direction: column; gap: 20px; }
+.research-item + .research-item { border-top: 1px solid var(--line-soft); padding-top: 18px; }
+.research-item h3 { font-family: var(--serif); font-size: 17px; font-weight: 500; color: var(--accent); margin-bottom: 5px; line-height: 1.4; }
+.research-item p { font-size: 14px; line-height: 1.75; color: var(--ink-soft); }
+.research-item .research-selected { font-size: 12.5px; color: var(--ink-mute); margin-top: 6px; }
+.experience-list { gap: 19px; }
+.experience-description { font-size: 13.5px; color: var(--ink-soft); margin-top: 7px; line-height: 1.65; }
+.news-list { max-height: none; overflow: visible; padding-right: 0; }
+.news-item[hidden] { display: none; }
+.news-toggle { margin-top: 12px; border: 0; background: none; color: var(--accent); cursor: pointer; font: inherit; font-size: 13px; }
+.news-toggle:hover { text-decoration: underline; }
+.publication-note { color: var(--ink-mute); font-size: 12.5px; margin: -5px 0 18px; }
+.publication-note a, .pub-link { color: var(--accent); }
+.publication-note a:hover, .pub-link:hover { text-decoration: underline; }
+.pub-description { font-size: 12.5px; color: var(--ink-soft); margin-top: 5px; line-height: 1.55; }
+.pub-link { font-size: 12px; }
+@media (max-width: 600px) { .topnav-inner { justify-content: center; padding-left: 10px; padding-right: 10px; } .topnav-links { gap: 13px; flex-wrap: wrap; justify-content: center; } .view-toggle button { padding: 5px 10px; } }
 </style>
-</head>
+</meta><!-- Deployment: retain profile.jpg, papers/ and Jiaqi_Ding_CV.pdf in their existing locations. Replace the public CV only after disclosure review. Confirm Patterns acceptance month (Dec 2026) before publishing. Papers with no verified URL in the supplied CV remain plain titles. --></head>
 <body>
-
 <nav class="topnav">
-  <div class="topnav-inner">
-    <div class="topnav-name">Jiaqi Ding</div>
-    <ul class="topnav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#news">News</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#more">More</a></li>
-    </ul>
-  </div>
-</nav>
-
-<div class="container">
-
-  <aside class="sidebar">
-    <div class="profile-photo"><img src="profile.jpg" alt="Jiaqi Ding"></div>
-    <h1 class="sidebar-name">Jiaqi Ding</h1>
-    <div class="sidebar-affiliation">PhD Candidate in Computer Science<br><a href="https://www.unc.edu" target="_blank">UNC-Chapel Hill</a></div>
-    <div class="sidebar-status">On the job market · Graduating May 2027</div>
-
-    <div class="sidebar-icons">
-      <a href="mailto:jiaqid@cs.unc.edu" title="Email">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-      </a>
-      <a href="https://scholar.google.com/citations?hl=en&user=5h5qru8AAAAJ&view_op=list_works" target="_blank" title="Google Scholar">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
-      </a>
-      <a href="https://github.com/jq-ding" target="_blank" title="GitHub">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-      </a>
-      <a href="https://www.linkedin.com/in/jiaqi-ding-b701282b9/" target="_blank" title="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-      </a>
-      <a href="Jiaqi_Ding_CV.pdf" target="_blank" title="CV">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-      </a>
-    </div>
-  </aside>
-
-  <main class="main">
-
-    <div class="section" id="about">
-      <h2 class="section-title"><span>About</span><span class="section-title-side">Hi 👋</span></h2>
-      <p class="about-text">
-        I am a fifth-year PhD candidate in Computer Science at <a href="https://www.unc.edu/" target="_blank">UNC-Chapel Hill</a>, working with <a href="https://www.acmlab.org/" target="_blank">Prof. Guorong Wu</a>. I expect to graduate in May 2027 and <strong>I am on the job market for Research Scientist positions</strong> in AI for health, AI for science and machine learning. Here is my <a href="Jiaqi_Ding_CV.pdf" target="_blank">CV</a>.
-      </p>
-      <p class="about-text">
-        My research focuses on <strong>machine learning for physiological and neural signals</strong>, with expertise in self-supervised representation learning, temporal dynamics modeling, and reliable and personalized AI. During my PhD I developed brain-inspired models for fMRI and graph data, including oscillatory graph neural networks and methods for replicable, individualized brain mapping. As a research intern at <strong>Samsung Research America</strong> I worked on wearable PPG, from self-supervised pretraining to longitudinal health monitoring.
-      </p>
-      <p class="about-text">
-        I also study how to evaluate <strong>memory in LLM agents</strong> with paradigms from cognitive science.
-      </p>
-    </div>
-
-    <div class="section" id="experience">
-      <h2 class="section-title"><span>Experience</span></h2>
-      <ul class="timeline">
-        <li class="tl-item">
-          <span class="tl-date">May — Nov 2026</span>
-          <div class="tl-content">
-            <div class="tl-title">Research Intern, Digital Health Team</div>
-            <div class="tl-sub">Samsung Research America · PPG-based aging clocks built on wearable foundation model representations, longitudinal analysis of exercise-related changes across timescales, and self-supervised pretraining for PPG.</div>
-          </div>
-        </li>
-        <li class="tl-item">
-          <span class="tl-date">2022 — present</span>
-          <div class="tl-content">
-            <div class="tl-title">Graduate Research Assistant, ACM Lab</div>
-            <div class="tl-sub">UNC-Chapel Hill · Brain-inspired models of neural dynamics, replicable learning on functional neuroimages, individualized brain parcellation, and evaluation of LLM agent memory.</div>
-          </div>
-        </li>
-      </ul>
-    </div>
-
-    <div class="section" id="news">
-      <h2 class="section-title"><span>News</span><span class="section-title-side">Recent</span></h2>
-      <ul class="news-list">
-        <li class="news-item"><span class="news-date">Dec 2026</span><span class="news-text">I am on the job market for <strong>Research Scientist</strong> positions, graduating in May 2027.</span></li>
-        <li class="news-item"><span class="news-date">Dec 2026</span><span class="news-text">1 paper accepted by <strong>Patterns</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Aug 2026</span><span class="news-text">1 paper accepted by <strong>EMNLP 2026 main</strong>.</span></li>
-        <li class="news-item"><span class="news-date">May 2026</span><span class="news-text">Excited to join <strong>Samsung Research America</strong> as a Research Intern in the Digital Health team, working on wearable devices, consumer health, and personalized digital health insights.</span></li>
-        <li class="news-item"><span class="news-date">Feb 2026</span><span class="news-text">1 paper accepted by <strong>Information Sciences</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Jan 2026</span><span class="news-text">Attended <strong>AAAI 2026</strong> and gave an <strong>Oral</strong> presentation.</span></li>
-        <li class="news-item"><span class="news-date">2026</span><span class="news-text">1 paper accepted by <strong>Medical Image Analysis</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Dec 2025</span><span class="news-text">1 paper accepted by <strong>AAAI 2026</strong> as <strong>Oral</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Dec 2025</span><span class="news-text">Attended <strong>NeurIPS 2025</strong> in San Diego.</span></li>
-        <li class="news-item"><span class="news-date">Sep 2025</span><span class="news-text">2 papers accepted by <strong>NeurIPS 2025</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Aug 2025</span><span class="news-text">1 paper accepted by <strong>Nature Communications</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Jun 2025</span><span class="news-text">1 paper accepted by <strong>IEEE TBME</strong>.</span></li>
-        <li class="news-item"><span class="news-date">2025</span><span class="news-text">1 paper accepted by <strong>Electronics</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Dec 2024</span><span class="news-text">1 paper accepted by <strong>AAAI 2025</strong> as <strong>Oral</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Oct 2024</span><span class="news-text">Attended <strong>MICCAI 2024</strong> in Marrakech.</span></li>
-        <li class="news-item"><span class="news-date">Sep 2024</span><span class="news-text">1 paper accepted by <strong>NeurIPS 2024</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Oct 2024</span><span class="news-text">2 papers accepted by <strong>MICCAI 2024</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Sep 2023</span><span class="news-text">1 paper accepted by <strong>NeurIPS 2023</strong>.</span></li>
-        <li class="news-item"><span class="news-date">2023</span><span class="news-text">2 papers accepted by <strong>MICCAI 2023</strong> and <strong>IEEE ISBI 2023</strong>.</span></li>
-        <li class="news-item"><span class="news-date">Aug 2022</span><span class="news-text">Joined Prof. Guorong Wu's group at <strong>UNC-Chapel Hill</strong> as a PhD student.</span></li>
-      </ul>
-    </div>
-
-    <div class="section" id="publications">
-      <h2 class="section-title">
-        <span>Publications</span>
-        <div class="view-toggle">
-          <button class="active" data-view="selected">Selected</button>
-          <button data-view="topic">By Topic</button>
-          <button data-view="year">By Year</button>
-        </div>
-      </h2>
-
-      <!-- SELECTED VIEW -->
-      <div class="view-content active" id="view-selected">
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/nature_comms.png" alt="Nature Communications 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.nature.com/articles/s41467-025-64471-2" target="_blank">Explore brain-inspired machine intelligence for connecting dots on graphs through holographic blueprint of oscillatory synchronization</a></div>
-              <div class="pub-authors">Tingting Dan*, <strong>Jiaqi Ding*</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Nature Communications, 2025</span><span class="pub-badge">Co-first</span></div>
-              <div class="pub-tldr">Oscillatory synchronization as an alternative to diffusion-based message passing on graphs, which mitigates over-smoothing in deep GNNs.</div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/let_brain_rhythm.png" alt="Let Brain Rhythm NeurIPS 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://openreview.net/forum?id=vZfqDwF09z" target="_blank">Let Brain Rhythm Shape Machine Intelligence for Connecting Dots on Graphs</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Zhixuan Zhou, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2025</span></div>
-              <div class="pub-tldr">A Kuramoto-based model that identifies brain rhythms from fMRI and extends to graph learning.</div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/memprobe.png" alt="MemProbe EMNLP 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2609.30558" target="_blank">Probing Stability–Plasticity Tradeoffs in Agent Memory through Cognitive Experimental Paradigms</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">EMNLP 2026</span><span class="pub-badge">Main</span><a class="pub-link" href="https://github.com/jq-ding/MemProbe" target="_blank">Code</a></div>
-              <div class="pub-tldr">Four diagnostic paradigms from cognitive science show that agent memory systems with similar accuracy differ in stability and plasticity.</div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/syncbrain.png" alt="SyncBrain AAAI 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/37156" target="_blank">SyncBrain: Exploring Brain Functional Dynamics Through Neural Oscillatory Synchronization</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Zhixuan Zhou, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">AAAI 2026</span><span class="pub-badge">Oral</span></div>
-              <div class="pub-tldr">Models functional brain dynamics as the synchronization of coupled oscillators for cognitive state decoding and disease prediction.</div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/principled_gnn.png" alt="PDEGNN-Bench Patterns 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title">PDEGNN-Bench: Benchmarking Graph Neural Networks through Governing Laws of Learning Dynamics</div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Patterns, 2026</span><span class="pub-badge">Accepted</span></div>
-              <div class="pub-tldr">A benchmark that examines how governing learning dynamics shape the representations of graph neural networks.</div>
-            </div>
-          </li>
-        </ul>
-      </div>
-
-      <!-- BY TOPIC VIEW -->
-      <div class="view-content" id="view-topic">
-
-        <!-- Theme 1: Brain-inspired -->
-        <div class="pub-group-title">Brain-inspired models for graphs and neuroimages</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/nature_comms.png" alt="Nature Communications 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.nature.com/articles/s41467-025-64471-2" target="_blank">Explore brain-inspired machine intelligence for connecting dots on graphs through holographic blueprint of oscillatory synchronization</a></div>
-              <div class="pub-authors">Tingting Dan*, <strong>Jiaqi Ding*</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Nature Communications, 2025</span><span class="pub-badge">Co-first</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/syncbrain.png" alt="SyncBrain AAAI 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/37156" target="_blank">SyncBrain: Exploring Brain Functional Dynamics Through Neural Oscillatory Synchronization</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Zhixuan Zhou, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">AAAI 2026</span><span class="pub-badge">Oral</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/let_brain_rhythm.png" alt="Let Brain Rhythm NeurIPS 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://openreview.net/forum?id=vZfqDwF09z" target="_blank">Let Brain Rhythm Shape Machine Intelligence for Connecting Dots on Graphs</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Zhixuan Zhou, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/tau_propagation.png" alt="Tau Propagation Multi-Layer Modeling">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2510.20148" target="_blank">Understanding Mechanistic Role of Structural and Functional Connectivity in Tau Propagation Through Multi-Layer Modeling</a></div>
-              <div class="pub-authors">Tingting Dan, Xinwei Huang, <strong>Jiaqi Ding</strong>, Yinggang Zheng, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">arXiv preprint, 2025</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <!-- Theme: Cognitively inspired agent memory -->
-        <div class="pub-group-title">Cognitively inspired evaluation of agent memory</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/memprobe.png" alt="MemProbe EMNLP 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2609.30558" target="_blank">Probing Stability–Plasticity Tradeoffs in Agent Memory through Cognitive Experimental Paradigms</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">EMNLP 2026</span><span class="pub-badge">Main</span><a class="pub-link" href="https://github.com/jq-ding/MemProbe" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <!-- Theme 2: Geometric -->
-        <div class="pub-group-title">Geometric modeling of brain networks</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/brainmap.png" alt="BrainMAP AAAI 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/33581" target="_blank">BrainMAP: Learning Multiple Activation Pathways in Brain Networks</a></div>
-              <div class="pub-authors">Song Wang, Zhenyu Lei, Zhen Tan, <strong>Jiaqi Ding</strong>, Xinyu Zhao, Yushun Dong, Guorong Wu, Tianlong Chen, Chen Chen, Aiying Zhang, Jundong Li</div>
-              <div class="pub-meta"><span class="pub-venue">AAAI 2025</span><span class="pub-badge">Oral</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/geodynamics.png" alt="GeoDynamics NeurIPS 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://openreview.net/forum?id=7WPi6VbtH0" target="_blank">GeoDynamics: A Geometric State-Space Neural Network for Understanding Brain Dynamics on Riemannian Manifolds</a></div>
-              <div class="pub-authors">Tingting Dan, <strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/neuropath.png" alt="NeuroPath NeurIPS 2024">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/7d60f19a8e5766910fd1798dc953869a-Abstract-Conference.html" target="_blank">NeuroPath: A Neural Pathway Transformer for Joining the Dots of Human Connectomes</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2024</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/neurodetour.png" alt="NeuroDetour MIA 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title">NeuroDetour: A Neural Pathway Transformer for Uncovering Structural-Functional Coupling Mechanisms in Human Connectome</div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Paul J. Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Medical Image Analysis, 2026</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/structural_detour.png" alt="Structural Detour MICCAI 2024">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_35" target="_blank">Representing Functional Connectivity with Structural Detour: A New Perspective to Decipher Structure-Function Coupling Mechanism</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Paul Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI 2024</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/rethinking_gnn.png" alt="Re-think GNN NeurIPS 2023">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/b9fd027eb16434174b8bb3d3b18110af-Abstract-Conference.html" target="_blank">Re-think and Re-design Graph Neural Networks in Spaces of Continuous Graph Diffusion Functionals</a></div>
-              <div class="pub-authors">Tingting Dan, <strong>Jiaqi Ding</strong>, Ziquan Wei, Shahar Kovalsky, Minjeong Kim, Won Hwa Kim, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/nonlocal.png" alt="Non-Local Information Exchange Electronics 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.mdpi.com/2079-9292/14/5/1047" target="_blank">Efficient Graph Representation Learning by Non-Local Information Exchange</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Electronics, 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2601.16340" target="_blank">Matrix-Response Generalized Linear Mixed Model with Applications to Longitudinal Brain Images</a></div>
-              <div class="pub-authors">Zhentao Yu, <strong>Jiaqi Ding</strong>, Guorong Wu, Quefeng Li</div>
-              <div class="pub-meta"><span class="pub-venue">arXiv preprint, 2026</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <!-- Theme 3: Replicability and benchmarking -->
-        <div class="pub-group-title">Replicability and benchmarking for neural and graph models</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/ieee_replicability.png" alt="IEEE TBME 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11318114" target="_blank">Scanning the Horizon of Replicability in Neuroscience: A Recipe of Developing Replicable Deep Models for Functional Neuroimages</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Ziquan Wei, Paul J. Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">IEEE TBME, 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/wasserstein.png" alt="Wasserstein MICCAI 2024">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_1" target="_blank">A Wasserstein Recipe for Replicable Machine Learning on Functional Neuroimages</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Ziquan Wei, Paul Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI 2024</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/information_sciences.png" alt="Information Sciences 2026 Dynamic FC">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2409.11377" target="_blank">Machine Learning on Dynamic Functional Connectivity: Promise, Pitfalls, and Interpretations</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Ziquan Wei, Paul J. Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Information Sciences, 2026</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/principled_gnn.png" alt="PDEGNN-Bench Patterns 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title">PDEGNN-Bench: Benchmarking Graph Neural Networks through Governing Laws of Learning Dynamics</div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Patterns, 2026</span><span class="pub-badge">Accepted</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title">Reliable Individualized Brain Parcellation through Functional Consistency</div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Under review</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <!-- Theme 4: Earlier work -->
-        <div class="pub-group-title">Earlier work — medical image analysis & bioinformatics</div>
-        <ul class="pub-list">
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-43901-8_5" target="_blank">A General Stitching Solution for Whole-Brain 3D Nuclei Instance Segmentation from Microscopy Images</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Mustafa Dere, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title">High Throughput Deep Model of 3D Nucleus Instance Segmentation by Stereo Stitching Contextual Gaps</div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Carolyn McCormick, Felix A. Kyere, Minjeong Kim, David Borland, Jason L. Stein, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">IEEE ISBI 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://doi.org/10.1093/bib/bbad099" target="_blank">IK-DDI: A Novel Framework Based on Instance Position Embedding and Key External Text for DDI Extraction</a></div>
-              <div class="pub-authors">Mingliang Dou, <strong>Jiaqi Ding</strong>, Genlang Chen, Junwen Duan, Fei Guo, Jijun Tang</div>
-              <div class="pub-meta"><span class="pub-venue">Briefings in Bioinformatics, 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0957417422017626" target="_blank">A Multi-Scale Multi-Model Deep Neural Network via Ensemble Strategy on High-Throughput Microscopy Image for Protein Subcellular Localization</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Junhai Xu, Jianguo Wei, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Expert Systems with Applications, 2023</span><a class="pub-link" href="https://github.com/jq-ding/PSL" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.frontiersin.org/articles/10.3389/fbioe.2021.697915/full" target="_blank">A Multichannel Deep Neural Network for Retina Vessel Segmentation via a Fusion Mechanism</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Zehua Zhang, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Frontiers in Bioengineering and Biotechnology, 2021</span><a class="pub-link" href="https://github.com/jq-ding/VesselSegmentation" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/article/10.1007/s00521-022-07086-8" target="_blank">Res2Unet: A Multi-Scale Channel Attention Network for Retinal Vessel Segmentation</a></div>
-              <div class="pub-authors">Xuejian Li, <strong>Jiaqi Ding</strong>, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Neural Computing and Applications, 2022</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.frontiersin.org/articles/10.3389/fbioe.2021.758495/full" target="_blank">Two-Stage Deep Neural Network via Ensemble Learning for Melanoma Classification</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Jie Song, Jiawei Li, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Frontiers in Bioengineering and Biotechnology, 2022</span><a class="pub-link" href="https://github.com/jq-ding/cls_Melanoma" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/9050815" target="_blank">Multi-Scale Time-Series Kernel-Based Learning Method for Brain Disease Diagnosis</a></div>
-              <div class="pub-authors">Zehua Zhang, <strong>Jiaqi Ding</strong>, Junhai Xu, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">IEEE JBHI, 2020</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://doi.org/10.1007/978-3-030-72087-2_14" target="_blank">A Deep Supervision CNN Network for Brain Tumor Segmentation</a></div>
-              <div class="pub-authors">Shiqiang Ma, Zehua Zhang, <strong>Jiaqi Ding</strong>, Xuejian Li, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI BrainLes Workshop, 2020</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-      </div>
-
-      <!-- BY YEAR VIEW -->
-      <div class="view-content" id="view-year">
-
-        <div class="pub-group-title">2026</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/memprobe.png" alt="MemProbe EMNLP 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2609.30558" target="_blank">Probing Stability–Plasticity Tradeoffs in Agent Memory through Cognitive Experimental Paradigms</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">EMNLP 2026</span><span class="pub-badge">Main</span><a class="pub-link" href="https://github.com/jq-ding/MemProbe" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/principled_gnn.png" alt="PDEGNN-Bench Patterns 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title">PDEGNN-Bench: Benchmarking Graph Neural Networks through Governing Laws of Learning Dynamics</div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Patterns, 2026</span><span class="pub-badge">Accepted</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/syncbrain.png" alt="SyncBrain AAAI 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/37156" target="_blank">SyncBrain: Exploring Brain Functional Dynamics Through Neural Oscillatory Synchronization</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Zhixuan Zhou, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">AAAI 2026</span><span class="pub-badge">Oral</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/information_sciences.png" alt="Information Sciences 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2409.11377" target="_blank">Machine Learning on Dynamic Functional Connectivity: Promise, Pitfalls, and Interpretations</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Ziquan Wei, Paul J. Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Information Sciences, 2026</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/neurodetour.png" alt="NeuroDetour MIA 2026">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title">NeuroDetour: A Neural Pathway Transformer for Uncovering Structural-Functional Coupling Mechanisms in Human Connectome</div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Paul J. Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Medical Image Analysis, 2026</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2601.16340" target="_blank">Matrix-Response Generalized Linear Mixed Model with Applications to Longitudinal Brain Images</a></div>
-              <div class="pub-authors">Zhentao Yu, <strong>Jiaqi Ding</strong>, Guorong Wu, Quefeng Li</div>
-              <div class="pub-meta"><span class="pub-venue">arXiv preprint, 2026</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title">Reliable Individualized Brain Parcellation through Functional Consistency</div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Under review</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="pub-group-title">2025</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/nature_comms.png" alt="Nature Communications 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.nature.com/articles/s41467-025-64471-2" target="_blank">Explore brain-inspired machine intelligence for connecting dots on graphs through holographic blueprint of oscillatory synchronization</a></div>
-              <div class="pub-authors">Tingting Dan*, <strong>Jiaqi Ding*</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Nature Communications, 2025</span><span class="pub-badge">Co-first</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/let_brain_rhythm.png" alt="Let Brain Rhythm NeurIPS 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://openreview.net/forum?id=vZfqDwF09z" target="_blank">Let Brain Rhythm Shape Machine Intelligence for Connecting Dots on Graphs</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Zhixuan Zhou, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/geodynamics.png" alt="GeoDynamics NeurIPS 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://openreview.net/forum?id=7WPi6VbtH0" target="_blank">GeoDynamics: A Geometric State-Space Neural Network for Understanding Brain Dynamics on Riemannian Manifolds</a></div>
-              <div class="pub-authors">Tingting Dan, <strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/brainmap.png" alt="BrainMAP AAAI 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/33581" target="_blank">BrainMAP: Learning Multiple Activation Pathways in Brain Networks</a></div>
-              <div class="pub-authors">Song Wang, Zhenyu Lei, Zhen Tan, <strong>Jiaqi Ding</strong>, Xinyu Zhao, Yushun Dong, Guorong Wu, Tianlong Chen, Chen Chen, Aiying Zhang, Jundong Li</div>
-              <div class="pub-meta"><span class="pub-venue">AAAI 2025</span><span class="pub-badge">Oral</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/ieee_replicability.png" alt="IEEE TBME 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11318114" target="_blank">Scanning the Horizon of Replicability in Neuroscience: A Recipe of Developing Replicable Deep Models for Functional Neuroimages</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Ziquan Wei, Paul J. Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">IEEE TBME, 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/nonlocal.png" alt="Non-Local Information Exchange Electronics 2025">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.mdpi.com/2079-9292/14/5/1047" target="_blank">Efficient Graph Representation Learning by Non-Local Information Exchange</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">Electronics, 2025</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/tau_propagation.png" alt="Tau Propagation Multi-Layer Modeling">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://arxiv.org/abs/2510.20148" target="_blank">Understanding Mechanistic Role of Structural and Functional Connectivity in Tau Propagation Through Multi-Layer Modeling</a></div>
-              <div class="pub-authors">Tingting Dan, Xinwei Huang, <strong>Jiaqi Ding</strong>, Yinggang Zheng, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">arXiv preprint, 2025</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="pub-group-title">2024</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/neuropath.png" alt="NeuroPath NeurIPS 2024">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/7d60f19a8e5766910fd1798dc953869a-Abstract-Conference.html" target="_blank">NeuroPath: A Neural Pathway Transformer for Joining the Dots of Human Connectomes</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2024</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/wasserstein.png" alt="Wasserstein MICCAI 2024">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_1" target="_blank">A Wasserstein Recipe for Replicable Machine Learning on Functional Neuroimages</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Tingting Dan, Ziquan Wei, Paul Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI 2024</span></div>
-            </div>
-          </li>
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/structural_detour.png" alt="Structural Detour MICCAI 2024">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_35" target="_blank">Representing Functional Connectivity with Structural Detour: A New Perspective to Decipher Structure-Function Coupling Mechanism</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Paul Laurienti, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI 2024</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="pub-group-title">2023</div>
-        <ul class="pub-list">
-
-          <li class="pub">
-            <div class="pub-thumb">
-              <img src="papers/rethinking_gnn.png" alt="Re-think GNN NeurIPS 2023">
-            </div>
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/b9fd027eb16434174b8bb3d3b18110af-Abstract-Conference.html" target="_blank">Re-think and Re-design Graph Neural Networks in Spaces of Continuous Graph Diffusion Functionals</a></div>
-              <div class="pub-authors">Tingting Dan, <strong>Jiaqi Ding</strong>, Ziquan Wei, Shahar Kovalsky, Minjeong Kim, Won Hwa Kim, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">NeurIPS 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-43901-8_5" target="_blank">A General Stitching Solution for Whole-Brain 3D Nuclei Instance Segmentation from Microscopy Images</a></div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Mustafa Dere, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title">High Throughput Deep Model of 3D Nucleus Instance Segmentation by Stereo Stitching Contextual Gaps</div>
-              <div class="pub-authors">Ziquan Wei, Tingting Dan, <strong>Jiaqi Ding</strong>, Carolyn McCormick, Felix A. Kyere, Minjeong Kim, David Borland, Jason L. Stein, Guorong Wu</div>
-              <div class="pub-meta"><span class="pub-venue">IEEE ISBI 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://doi.org/10.1093/bib/bbad099" target="_blank">IK-DDI: A Novel Framework Based on Instance Position Embedding and Key External Text for DDI Extraction</a></div>
-              <div class="pub-authors">Mingliang Dou, <strong>Jiaqi Ding</strong>, Genlang Chen, Junwen Duan, Fei Guo, Jijun Tang</div>
-              <div class="pub-meta"><span class="pub-venue">Briefings in Bioinformatics, 2023</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0957417422017626" target="_blank">A Multi-Scale Multi-Model Deep Neural Network via Ensemble Strategy on High-Throughput Microscopy Image for Protein Subcellular Localization</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Junhai Xu, Jianguo Wei, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Expert Systems with Applications, 2023</span><a class="pub-link" href="https://github.com/jq-ding/PSL" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="pub-group-title">2022</div>
-        <ul class="pub-list">
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://link.springer.com/article/10.1007/s00521-022-07086-8" target="_blank">Res2Unet: A Multi-Scale Channel Attention Network for Retinal Vessel Segmentation</a></div>
-              <div class="pub-authors">Xuejian Li, <strong>Jiaqi Ding</strong>, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Neural Computing and Applications, 2022</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.frontiersin.org/articles/10.3389/fbioe.2021.758495/full" target="_blank">Two-Stage Deep Neural Network via Ensemble Learning for Melanoma Classification</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Jie Song, Jiawei Li, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Frontiers in Bioengineering and Biotechnology, 2022</span><a class="pub-link" href="https://github.com/jq-ding/cls_Melanoma" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="pub-group-title">2021 & earlier</div>
-        <ul class="pub-list">
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://www.frontiersin.org/articles/10.3389/fbioe.2021.697915/full" target="_blank">A Multichannel Deep Neural Network for Retina Vessel Segmentation via a Fusion Mechanism</a></div>
-              <div class="pub-authors"><strong>Jiaqi Ding</strong>, Zehua Zhang, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">Frontiers in Bioengineering and Biotechnology, 2021</span><a class="pub-link" href="https://github.com/jq-ding/VesselSegmentation" target="_blank">Code</a></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/9050815" target="_blank">Multi-Scale Time-Series Kernel-Based Learning Method for Brain Disease Diagnosis</a></div>
-              <div class="pub-authors">Zehua Zhang, <strong>Jiaqi Ding</strong>, Junhai Xu, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">IEEE JBHI, 2020</span></div>
-            </div>
-          </li>
-
-          <li class="pub pub-text-only">
-            <div class="pub-content">
-              <div class="pub-title"><a href="https://doi.org/10.1007/978-3-030-72087-2_14" target="_blank">A Deep Supervision CNN Network for Brain Tumor Segmentation</a></div>
-              <div class="pub-authors">Shiqiang Ma, Zehua Zhang, <strong>Jiaqi Ding</strong>, Xuejian Li, Jijun Tang, Fei Guo</div>
-              <div class="pub-meta"><span class="pub-venue">MICCAI BrainLes Workshop, 2020</span></div>
-            </div>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </div>
-
-    <div class="section" id="education">
-      <h2 class="section-title"><span>Education</span></h2>
-      <ul class="timeline">
-        <li class="tl-item">
-          <span class="tl-date">2022 — May 2027</span>
-          <div class="tl-content">
-            <div class="tl-title">PhD in Computer Science (expected)</div>
-            <div class="tl-sub">UNC-Chapel Hill · Advised by <a href="https://wugrlab.web.unc.edu/" target="_blank">Prof. Guorong Wu</a></div>
-          </div>
-        </li>
-        <li class="tl-item">
-          <span class="tl-date">2019 — 2022</span>
-          <div class="tl-content">
-            <div class="tl-title">M.S. in Computer Technology</div>
-            <div class="tl-sub">Tianjin University · Advised by Prof. Fei Guo and Prof. Jijun Tang</div>
-          </div>
-        </li>
-        <li class="tl-item">
-          <span class="tl-date">2014 — 2018</span>
-          <div class="tl-content">
-            <div class="tl-title">B.S. in Digital Media Technology</div>
-            <div class="tl-sub">Shandong University</div>
-          </div>
-        </li>
-      </ul>
-    </div>
-
-    <div class="section" id="more">
-      <h2 class="section-title"><span>Honors & Services</span></h2>
-      <div class="two-col">
-        <div class="col-section">
-          <h3>Honors</h3>
-          <ul>
-            <li>AAAI 2026 Student Scholarship</li>
-            <li>AAAI 2026 Oral presentation</li>
-            <li>UNC Graduate School Travel Award</li>
-          </ul>
-        </div>
-        <div class="col-section">
-          <h3>Services</h3>
-          <ul>
-            <li><strong>Reviewer</strong> · ICML, ICLR, NeurIPS, AAAI, MICCAI</li>
-            <li><strong>Program Committee</strong> · T4V @ CVPR 2023, 2024</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer">© 2026 Jiaqi Ding · Last updated December 2026</div>
-
-  </main>
-
+<div class="topnav-inner">
+<div class="topnav-name">Jiaqi Ding</div>
+<ul class="topnav-links"><li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#experience">Experience</a></li><li><a href="#publications">Publications</a></li><li><a href="Jiaqi_Ding_CV.pdf" rel="noopener noreferrer" target="_blank">CV</a></li></ul>
 </div>
-
+</nav>
+<div class="container">
+<aside class="sidebar">
+<div class="profile-photo"><img alt="Jiaqi Ding" src="profile.jpg"/></div>
+<h1 class="sidebar-name">Jiaqi Ding</h1>
+<div class="sidebar-affiliation">PhD Candidate in Computer Science<br/><a href="https://www.unc.edu" rel="noopener noreferrer" target="_blank">UNC-Chapel Hill</a></div><div class="sidebar-graduation">Expected graduation: May 2027</div>
+<div class="sidebar-icons">
+<a href="mailto:jiaqid@cs.unc.edu" title="Email">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+</a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=5h5qru8AAAAJ&amp;view_op=list_works" rel="noopener noreferrer" target="_blank" title="Google Scholar">
+<svg fill="currentColor" viewbox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg>
+</a>
+<a href="https://github.com/jq-ding" rel="noopener noreferrer" target="_blank" title="GitHub">
+<svg fill="currentColor" viewbox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+</a>
+<a href="https://www.linkedin.com/in/jiaqi-ding-b701282b9/" rel="noopener noreferrer" target="_blank" title="LinkedIn">
+<svg fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+</a>
+<a href="Jiaqi_Ding_CV.pdf" rel="noopener noreferrer" target="_blank" title="CV">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" x2="8" y1="13" y2="13"></line><line x1="16" x2="8" y1="17" y2="17"></line></svg>
+</a>
+</div><div class="sidebar-opportunities"><div class="sidebar-opportunities-title">Open to full-time research opportunities</div><div class="sidebar-opportunities-detail">Starting Spring/Summer 2027<br/>Research Scientist · Applied Scientist</div></div><div class="sidebar-cv"><a href="Jiaqi_Ding_CV.pdf" rel="noopener noreferrer" target="_blank">Curriculum Vitae <span aria-hidden="true">↗</span></a></div>
+</aside>
+<main class="main">
+<div class="section" id="about">
+<h2 class="section-title"><span>About</span><span class="section-title-side">Hi 👋</span></h2>
+<p class="about-text">I am a fifth-year Ph.D. candidate in Computer Science at the <a href="https://www.unc.edu/" rel="noopener noreferrer" target="_blank">University of North Carolina at Chapel Hill</a>, advised by <a href="https://www.acmlab.org/" rel="noopener noreferrer" target="_blank">Prof. Guorong Wu</a>. I expect to graduate in Spring 2027. Previously, I received my M.S. from Tianjin University and my B.S. from Shandong University.</p>
+<p class="about-text">My research lies at the intersection of <strong>machine learning, biological intelligence, and human health</strong>. I am interested in developing principled learning methods for complex structured and temporal data, understanding learning dynamics and memory in artificial systems, and building reliable and personalized AI for scientific and health applications.</p>
+<p class="about-text">My work spans brain-inspired machine learning, representation learning for neural and physiological signals, and cognitively inspired evaluation of AI agent memory. I was also a Research Intern at Samsung Research America, where I worked on wearable sensing, self-supervised learning of physiological signals, and personalized digital health.</p>
+<p class="about-text">I am currently seeking full-time <strong>Research Scientist and Applied Scientist opportunities</strong> starting in Spring/Summer 2027, particularly in machine learning, AI for Health, and AI for Science.</p>
+</div><div class="section" id="research">
+<h2 class="section-title"><span>Research Interests</span></h2>
+<div class="research-list">
+<div class="research-item"><h3>Learning Dynamics and Representation Learning</h3><p>I study how underlying learning mechanisms shape representations in neural networks. My work explores biologically and physically inspired architectures, oscillatory synchronization, graph representation learning, and systematic evaluation of learning dynamics.</p><p class="research-selected">Selected work: BRICK, PDEGNN-Bench, Nature Communications 2025.</p></div>
+<div class="research-item"><h3>AI for Health and Neuroscience</h3><p>I develop machine learning methods for neural and physiological signals, focusing on temporal dynamics, self-supervised representation learning, measurement reliability, and individualized modeling. My research spans functional neuroimaging, wearable sensing, and longitudinal health assessment.</p><p class="research-selected">Selected work: SyncBrain, replicable neuroimaging models, Samsung Digital Health research.</p></div>
+<div class="research-item"><h3>Learning and Memory in AI Agents</h3><p>I draw on cognitive science to understand how artificial agents acquire, retain, and update information over time. My work investigates memory stability–plasticity trade-offs through controlled experimental paradigms and diagnostic evaluation.</p><p class="research-selected">Selected work: MemProbe, EMNLP 2026 Main.</p></div>
+</div></div>
+<div class="section" id="experience"><h2 class="section-title"><span>Research Experience</span></h2><ul class="timeline experience-list">
+<li class="tl-item"><span class="tl-date">May – Nov 2026</span><div class="tl-content"><div class="tl-title">Samsung Research America</div><div class="tl-sub">Research Intern · Digital Health Team</div><p class="experience-description">Worked on self-supervised representation learning for wearable physiological signals, PPG-based health modeling, longitudinal analysis of physiological dynamics, and prospective wearable-based human studies.</p></div></li>
+<li class="tl-item"><span class="tl-date">Aug 2022 – Present</span><div class="tl-content"><div class="tl-title">University of North Carolina at Chapel Hill</div><div class="tl-sub">Graduate Research Assistant · ACM Lab</div><p class="experience-description">Research on brain-inspired machine learning, neural dynamics, graph representation learning, replicable and individualized neuroimaging models, and cognitive evaluation of AI agent memory.</p></div></li>
+<li class="tl-item"><span class="tl-date">Sep 2021 – Jun 2022</span><div class="tl-content"><div class="tl-title">Chinese Academy of Sciences</div><div class="tl-sub">Guest Student</div><p class="experience-description">Multimodal machine learning for autism research using Hi-C and fMRI data.</p></div></li>
+<li class="tl-item"><span class="tl-date">Sep 2019 – Sep 2021</span><div class="tl-content"><div class="tl-title">Tianjin University</div><div class="tl-sub">Graduate Research Assistant</div><p class="experience-description">Deep learning for medical image analysis and bioinformatics, including retinal vessel segmentation, melanoma classification, and protein subcellular localization.</p></div></li>
+</ul></div>
+<div class="section" id="news">
+<h2 class="section-title"><span>News</span><span class="section-title-side">Recent</span></h2>
+<ul class="news-list" id="news-list"><li class="news-item"><span class="news-date">Dec 2026</span><span class="news-text">Our paper <strong>PDEGNN-Bench</strong> has been accepted for publication in <strong>Patterns</strong>.</span></li><li class="news-item"><span class="news-date">Nov 2026</span><span class="news-text">Completed my research internship with the Digital Health Team at <strong>Samsung Research America</strong>.</span></li>
+<li class="news-item"><span class="news-date">Aug 2026</span><span class="news-text">Our paper <strong>MemProbe</strong> has been accepted to <strong>EMNLP 2026 Main</strong>.</span></li>
+<li class="news-item"><span class="news-date">May 2026</span><span class="news-text">Joined <strong>Samsung Research America</strong> as a Research Intern in the Digital Health Team.</span></li>
+<li class="news-item"><span class="news-date">Feb 2026</span><span class="news-text">1 paper accepted by <strong>Information Sciences</strong>.</span></li>
+<li class="news-item"><span class="news-date">Jan 2026</span><span class="news-text">Presented <strong>SyncBrain</strong> as an oral presentation at <strong>AAAI 2026</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">2026</span><span class="news-text">1 paper accepted by <strong>Medical Image Analysis</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Dec 2025</span><span class="news-text">1 paper accepted by <strong>AAAI 2026</strong> as <strong>Oral</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Dec 2025</span><span class="news-text">Attended <strong>NeurIPS 2025</strong> in San Diego.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Sep 2025</span><span class="news-text">2 papers accepted by <strong>NeurIPS 2025</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Aug 2025</span><span class="news-text">1 paper accepted by <strong>Nature Communications</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Jun 2025</span><span class="news-text">1 paper accepted by <strong>IEEE TBME</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">2025</span><span class="news-text">1 paper accepted by <strong>Electronics</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Dec 2024</span><span class="news-text">1 paper accepted by <strong>AAAI 2025</strong> as <strong>Oral</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Oct 2024</span><span class="news-text">Attended <strong>MICCAI 2024</strong> in Marrakech.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Sep 2024</span><span class="news-text">1 paper accepted by <strong>NeurIPS 2024</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Oct 2024</span><span class="news-text">2 papers accepted by <strong>MICCAI 2024</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Sep 2023</span><span class="news-text">1 paper accepted by <strong>NeurIPS 2023</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">2023</span><span class="news-text">2 papers accepted by <strong>MICCAI 2023</strong> and <strong>IEEE ISBI 2023</strong>.</span></li>
+<li class="news-item earlier-news" hidden=""><span class="news-date">Aug 2022</span><span class="news-text">Joined Prof. Guorong Wu's group at <strong>UNC-Chapel Hill</strong> as a PhD student.</span></li>
+</ul><button aria-controls="news-list" aria-expanded="false" class="news-toggle" type="button">Show earlier news</button>
+</div>
+<div class="section" id="publications"><h2 class="section-title"><span>Publications</span><div aria-label="Publication view" class="view-toggle" role="group"><button aria-pressed="true" class="active" data-view="selected" type="button">Selected</button><button aria-pressed="false" data-view="topic" type="button">By Topic</button><button aria-pressed="false" data-view="year" type="button">By Year</button></div></h2><p class="publication-note">* Equal contribution · <a href="https://scholar.google.com/citations?hl=en&amp;user=5h5qru8AAAAJ&amp;view_op=list_works" rel="noopener noreferrer" target="_blank">Full publication list on Google Scholar</a></p><div class="view-content active" id="view-selected"></div><div class="view-content" id="view-topic"></div><div class="view-content" id="view-year"></div><noscript>Please enable JavaScript to view the publication lists, or visit <a href="https://scholar.google.com/citations?user=5h5qru8AAAAJ">Google Scholar</a>.</noscript></div>
+<div class="section" id="education">
+<h2 class="section-title"><span>Education</span></h2>
+<ul class="timeline">
+<li class="tl-item">
+<span class="tl-date">2022 – Present</span>
+<div class="tl-content">
+<div class="tl-title">PhD in Computer Science</div>
+<div class="tl-sub">UNC-Chapel Hill · Advised by <a href="https://wugrlab.web.unc.edu/" rel="noopener noreferrer" target="_blank">Prof. Guorong Wu</a> · Expected May 2027</div>
+</div>
+</li>
+<li class="tl-item">
+<span class="tl-date">2019 — 2022</span>
+<div class="tl-content">
+<div class="tl-title">M.S. in Computer Technology</div>
+<div class="tl-sub">Tianjin University · Advised by Prof. Fei Guo and Prof. Jijun Tang</div>
+</div>
+</li>
+<li class="tl-item">
+<span class="tl-date">2014 — 2018</span>
+<div class="tl-content">
+<div class="tl-title">B.S. in Digital Media Technology</div>
+<div class="tl-sub">Shandong University</div>
+</div>
+</li>
+</ul>
+</div>
+<div class="section" id="more">
+<h2 class="section-title"><span>Honors &amp; Services</span></h2>
+<div class="two-col">
+<div class="col-section">
+<h3>Honors</h3>
+<ul>
+<li>AAAI 2026 Student Scholarship</li>
+<li>UNC Graduate School Travel Award</li>
+</ul>
+</div>
+<div class="col-section">
+<h3>Services</h3>
+<ul>
+<li><strong>Reviewer</strong> · ICML, ICLR, NeurIPS, AAAI, MICCAI</li>
+<li><strong>Program Committee</strong> · T4V @ CVPR 2023, 2024</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="footer">© 2026 Jiaqi Ding · Last updated December 2026</div>
+</main>
+</div>
 <script>
-  document.querySelectorAll('.view-toggle button').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const view = btn.dataset.view;
-      document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.view-content').forEach(c => c.classList.remove('active'));
-      document.getElementById('view-' + view).classList.add('active');
-    });
-  });
+// Single source of truth: edit this array when adding or updating a paper.
+const publications = [
+  {
+    "title": "Explore brain-inspired machine intelligence for connecting dots on graphs through holographic blueprint of oscillatory synchronization",
+    "authors": [
+      "Tingting Dan*",
+      "Jiaqi Ding*",
+      "Guorong Wu"
+    ],
+    "venue": "Nature Communications, 2025",
+    "year": "2025",
+    "yearOrder": 5,
+    "topic": "Brain-Inspired Learning and Neural Dynamics",
+    "image": "papers/nature_comms.png",
+    "alt": "Nature Communications 2025",
+    "badge": "Co-first",
+    "paper": "https://www.nature.com/articles/s41467-025-64471-2",
+    "code": "",
+    "selected": 0,
+    "description": "Oscillatory synchronization as a mechanism for brain-inspired graph intelligence."
+  },
+  {
+    "title": "SyncBrain: Exploring Brain Functional Dynamics Through Neural Oscillatory Synchronization",
+    "authors": [
+      "Jiaqi Ding",
+      "Tingting Dan",
+      "Zhixuan Zhou",
+      "Guorong Wu"
+    ],
+    "venue": "AAAI 2026",
+    "year": "2026",
+    "yearOrder": 1,
+    "topic": "Brain-Inspired Learning and Neural Dynamics",
+    "image": "papers/syncbrain.png",
+    "alt": "SyncBrain AAAI 2026",
+    "badge": "Oral",
+    "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37156",
+    "code": "",
+    "selected": 1,
+    "description": "Modeling functional brain dynamics using coupled neural oscillators."
+  },
+  {
+    "title": "Let Brain Rhythm Shape Machine Intelligence for Connecting Dots on Graphs",
+    "authors": [
+      "Jiaqi Ding",
+      "Tingting Dan",
+      "Zhixuan Zhou",
+      "Guorong Wu"
+    ],
+    "venue": "NeurIPS 2025",
+    "year": "2025",
+    "yearOrder": 6,
+    "topic": "Brain-Inspired Learning and Neural Dynamics",
+    "image": "papers/let_brain_rhythm.png",
+    "alt": "Let Brain Rhythm NeurIPS 2025",
+    "badge": "",
+    "paper": "https://openreview.net/forum?id=vZfqDwF09z",
+    "code": "",
+    "selected": 2,
+    "description": "Graph representation learning through oscillatory synchronization."
+  },
+  {
+    "title": "Understanding Mechanistic Role of Structural and Functional Connectivity in Tau Propagation Through Multi-Layer Modeling",
+    "authors": [
+      "Tingting Dan",
+      "Xinwei Huang",
+      "Jiaqi Ding",
+      "Yinggang Zheng",
+      "Guorong Wu"
+    ],
+    "venue": "arXiv preprint, 2025",
+    "year": "2025",
+    "yearOrder": 11,
+    "topic": "Brain-Inspired Learning and Neural Dynamics",
+    "image": "papers/tau_propagation.png",
+    "alt": "Tau Propagation Multi-Layer Modeling",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Probing Stability–Plasticity Tradeoffs in Agent Memory through Cognitive Experimental Paradigms",
+    "authors": [
+      "Jiaqi Ding",
+      "Guorong Wu"
+    ],
+    "venue": "EMNLP 2026",
+    "year": "2026",
+    "yearOrder": 0,
+    "topic": "Learning and Memory in AI Agents",
+    "image": "papers/memprobe.png",
+    "alt": "MemProbe EMNLP 2026",
+    "badge": "Main",
+    "paper": "https://arxiv.org/abs/2609.30558",
+    "code": "https://github.com/jq-ding/MemProbe",
+    "selected": 3,
+    "description": "Diagnostic evaluation of learning and memory mechanisms in AI agents."
+  },
+  {
+    "title": "BrainMAP: Learning Multiple Activation Pathways in Brain Networks",
+    "authors": [
+      "Song Wang",
+      "Zhenyu Lei",
+      "Zhen Tan",
+      "Jiaqi Ding",
+      "Xinyu Zhao",
+      "Yushun Dong",
+      "Guorong Wu",
+      "Tianlong Chen",
+      "Chen Chen",
+      "Aiying Zhang",
+      "Jundong Li"
+    ],
+    "venue": "AAAI 2025",
+    "year": "2025",
+    "yearOrder": 8,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "papers/brainmap.png",
+    "alt": "BrainMAP AAAI 2025",
+    "badge": "Oral",
+    "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33581",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "GeoDynamics: A Geometric State-Space Neural Network for Understanding Brain Dynamics on Riemannian Manifolds",
+    "authors": [
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Guorong Wu"
+    ],
+    "venue": "NeurIPS 2025",
+    "year": "2025",
+    "yearOrder": 7,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "papers/geodynamics.png",
+    "alt": "GeoDynamics NeurIPS 2025",
+    "badge": "",
+    "paper": "https://openreview.net/forum?id=7WPi6VbtH0",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "NeuroPath: A Neural Pathway Transformer for Joining the Dots of Human Connectomes",
+    "authors": [
+      "Ziquan Wei",
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Guorong Wu"
+    ],
+    "venue": "NeurIPS 2024",
+    "year": "2024",
+    "yearOrder": 12,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "papers/neuropath.png",
+    "alt": "NeuroPath NeurIPS 2024",
+    "badge": "",
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7d60f19a8e5766910fd1798dc953869a-Abstract-Conference.html",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "NeuroDetour: A Neural Pathway Transformer for Uncovering Structural-Functional Coupling Mechanisms in Human Connectome",
+    "authors": [
+      "Ziquan Wei",
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Paul J. Laurienti",
+      "Guorong Wu"
+    ],
+    "venue": "Medical Image Analysis, 2026",
+    "year": "2026",
+    "yearOrder": 3,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "papers/neurodetour.png",
+    "alt": "NeuroDetour MIA 2026",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Representing Functional Connectivity with Structural Detour: A New Perspective to Decipher Structure-Function Coupling Mechanism",
+    "authors": [
+      "Ziquan Wei",
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Paul Laurienti",
+      "Guorong Wu"
+    ],
+    "venue": "MICCAI 2024",
+    "year": "2024",
+    "yearOrder": 14,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "papers/structural_detour.png",
+    "alt": "Structural Detour MICCAI 2024",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Re-think and Re-design Graph Neural Networks in Spaces of Continuous Graph Diffusion Functionals",
+    "authors": [
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Ziquan Wei",
+      "Shahar Kovalsky",
+      "Minjeong Kim",
+      "Won Hwa Kim",
+      "Guorong Wu"
+    ],
+    "venue": "NeurIPS 2023",
+    "year": "2023",
+    "yearOrder": 15,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "papers/rethinking_gnn.png",
+    "alt": "Re-think GNN NeurIPS 2023",
+    "badge": "",
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/b9fd027eb16434174b8bb3d3b18110af-Abstract-Conference.html",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Efficient Graph Representation Learning by Non-Local Information Exchange",
+    "authors": [
+      "Ziquan Wei",
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Guorong Wu"
+    ],
+    "venue": "Electronics, 2025",
+    "year": "2025",
+    "yearOrder": 10,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "papers/nonlocal.png",
+    "alt": "Non-Local Information Exchange Electronics 2025",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Matrix-Response Generalized Linear Mixed Model with Applications to Longitudinal Brain Images",
+    "authors": [
+      "Zhentao Yu",
+      "Jiaqi Ding",
+      "Guorong Wu",
+      "Quefeng Li"
+    ],
+    "venue": "arXiv preprint, 2026",
+    "year": "2026",
+    "yearOrder": 4,
+    "topic": "Geometric and Structured Representation Learning",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Scanning the Horizon of Replicability in Neuroscience: A Recipe of Developing Replicable Deep Models for Functional Neuroimages",
+    "authors": [
+      "Jiaqi Ding",
+      "Tingting Dan",
+      "Ziquan Wei",
+      "Paul J. Laurienti",
+      "Guorong Wu"
+    ],
+    "venue": "IEEE TBME, 2025",
+    "year": "2025",
+    "yearOrder": 9,
+    "topic": "Reliable Machine Learning and Benchmarking",
+    "image": "papers/ieee_replicability.png",
+    "alt": "IEEE TBME 2025",
+    "badge": "",
+    "paper": "https://ieeexplore.ieee.org/abstract/document/11318114",
+    "code": "",
+    "selected": 5,
+    "description": "Reliable representation learning across repeated measurements and heterogeneous cohorts."
+  },
+  {
+    "title": "A Wasserstein Recipe for Replicable Machine Learning on Functional Neuroimages",
+    "authors": [
+      "Jiaqi Ding",
+      "Tingting Dan",
+      "Ziquan Wei",
+      "Paul Laurienti",
+      "Guorong Wu"
+    ],
+    "venue": "MICCAI 2024",
+    "year": "2024",
+    "yearOrder": 13,
+    "topic": "Reliable Machine Learning and Benchmarking",
+    "image": "papers/wasserstein.png",
+    "alt": "Wasserstein MICCAI 2024",
+    "badge": "",
+    "paper": "https://link.springer.com/chapter/10.1007/978-3-031-72069-7_1",
+    "code": "",
+    "selected": 7,
+    "description": "Optimal-transport-based learning for replicable functional neuroimaging."
+  },
+  {
+    "title": "Machine Learning on Dynamic Functional Connectivity: Promise, Pitfalls, and Interpretations",
+    "authors": [
+      "Jiaqi Ding",
+      "Tingting Dan",
+      "Ziquan Wei",
+      "Paul J. Laurienti",
+      "Guorong Wu"
+    ],
+    "venue": "Information Sciences, 2026",
+    "year": "2026",
+    "yearOrder": 2,
+    "topic": "Reliable Machine Learning and Benchmarking",
+    "image": "papers/information_sciences.png",
+    "alt": "Information Sciences 2026 Dynamic FC",
+    "badge": "",
+    "paper": "https://arxiv.org/abs/2409.11377",
+    "code": "",
+    "selected": 6,
+    "description": "Systematic evaluation of deep learning models for dynamic functional connectivity."
+  },
+  {
+    "title": "PDEGNN-Bench: Benchmarking Graph Neural Networks through Governing Laws of Learning Dynamics",
+    "authors": [
+      "Jiaqi Ding",
+      "Tingting Dan",
+      "Guorong Wu"
+    ],
+    "venue": "Patterns (accepted)",
+    "year": "2026",
+    "yearOrder": -1,
+    "topic": "Reliable Machine Learning and Benchmarking",
+    "image": "papers/principled_gnn.png",
+    "alt": "Towards Principled Design GNN",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": 4,
+    "description": "Mechanistic benchmarking of graph neural networks and their learning dynamics."
+  },
+  {
+    "title": "A General Stitching Solution for Whole-Brain 3D Nuclei Instance Segmentation from Microscopy Images",
+    "authors": [
+      "Ziquan Wei",
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Mustafa Dere",
+      "Guorong Wu"
+    ],
+    "venue": "MICCAI 2023",
+    "year": "2023",
+    "yearOrder": 16,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "High Throughput Deep Model of 3D Nucleus Instance Segmentation by Stereo Stitching Contextual Gaps",
+    "authors": [
+      "Ziquan Wei",
+      "Tingting Dan",
+      "Jiaqi Ding",
+      "Carolyn McCormick",
+      "Felix A. Kyere",
+      "Minjeong Kim",
+      "David Borland",
+      "Jason L. Stein",
+      "Guorong Wu"
+    ],
+    "venue": "IEEE ISBI 2023",
+    "year": "2023",
+    "yearOrder": 17,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "IK-DDI: A Novel Framework Based on Instance Position Embedding and Key External Text for DDI Extraction",
+    "authors": [
+      "Mingliang Dou",
+      "Jiaqi Ding",
+      "Genlang Chen",
+      "Junwen Duan",
+      "Fei Guo",
+      "Jijun Tang"
+    ],
+    "venue": "Briefings in Bioinformatics, 2023",
+    "year": "2023",
+    "yearOrder": 18,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "A Multi-Scale Multi-Model Deep Neural Network via Ensemble Strategy on High-Throughput Microscopy Image for Protein Subcellular Localization",
+    "authors": [
+      "Jiaqi Ding",
+      "Junhai Xu",
+      "Jianguo Wei",
+      "Jijun Tang",
+      "Fei Guo"
+    ],
+    "venue": "Expert Systems with Applications, 2023",
+    "year": "2023",
+    "yearOrder": 19,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "A Multichannel Deep Neural Network for Retina Vessel Segmentation via a Fusion Mechanism",
+    "authors": [
+      "Jiaqi Ding",
+      "Zehua Zhang",
+      "Jijun Tang",
+      "Fei Guo"
+    ],
+    "venue": "Frontiers in Bioengineering and Biotechnology, 2021",
+    "year": "2021 & earlier",
+    "yearOrder": 22,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Res2Unet: A Multi-Scale Channel Attention Network for Retinal Vessel Segmentation",
+    "authors": [
+      "Xuejian Li",
+      "Jiaqi Ding",
+      "Jijun Tang",
+      "Fei Guo"
+    ],
+    "venue": "Neural Computing and Applications, 2022",
+    "year": "2022",
+    "yearOrder": 20,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Two-Stage Deep Neural Network via Ensemble Learning for Melanoma Classification",
+    "authors": [
+      "Jiaqi Ding",
+      "Jie Song",
+      "Jiawei Li",
+      "Jijun Tang",
+      "Fei Guo"
+    ],
+    "venue": "Frontiers in Bioengineering and Biotechnology, 2022",
+    "year": "2022",
+    "yearOrder": 21,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "Multi-Scale Time-Series Kernel-Based Learning Method for Brain Disease Diagnosis",
+    "authors": [
+      "Zehua Zhang",
+      "Jiaqi Ding",
+      "Junhai Xu",
+      "Jijun Tang",
+      "Fei Guo"
+    ],
+    "venue": "IEEE JBHI, 2020",
+    "year": "2021 & earlier",
+    "yearOrder": 23,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  },
+  {
+    "title": "A Deep Supervision CNN Network for Brain Tumor Segmentation",
+    "authors": [
+      "Shiqiang Ma",
+      "Zehua Zhang",
+      "Jiaqi Ding",
+      "Xuejian Li",
+      "Jijun Tang",
+      "Fei Guo"
+    ],
+    "venue": "MICCAI BrainLes Workshop, 2020",
+    "year": "2021 & earlier",
+    "yearOrder": 24,
+    "topic": "Biomedical AI and Medical Image Analysis",
+    "image": "",
+    "alt": "",
+    "badge": "",
+    "paper": "",
+    "code": "",
+    "selected": null,
+    "description": ""
+  }
+];
+const topics = ["Brain-Inspired Learning and Neural Dynamics", "Learning and Memory in AI Agents", "Geometric and Structured Representation Learning", "Reliable Machine Learning and Benchmarking", "Biomedical AI and Medical Image Analysis"];
+const yearGroups = ['2026','2025','2024','2023','2022','2021 & earlier'];
+function el(tag, cls, text) { const n=document.createElement(tag); if(cls)n.className=cls; if(text!==undefined)n.textContent=text; return n; }
+function extLink(url,text,cls) { const a=el('a',cls,text); a.href=url; a.target='_blank'; a.rel='noopener noreferrer'; return a; }
+function paperItem(p,selected) {
+  const li=el('li','pub'+(p.image?'':' pub-text-only'));
+  if(p.image) { const thumb=el('div','pub-thumb'); const img=el('img'); img.src=p.image;img.alt=p.alt||p.title;img.loading='lazy'; thumb.append(img);li.append(thumb); }
+  const content=el('div','pub-content'); const title=el('div','pub-title');
+  if(p.paper)title.append(extLink(p.paper,p.title)); else title.textContent=p.title;
+  const authors=el('div','pub-authors'); p.authors.forEach((a,i)=>{if(i)authors.append(document.createTextNode(', '));authors.append(a.startsWith('Jiaqi Ding')?el('strong','',a):document.createTextNode(a));});
+  const meta=el('div','pub-meta');meta.append(el('span','pub-venue',p.venue));if(p.badge)meta.append(el('span','pub-badge',p.badge));if(p.paper)meta.append(extLink(p.paper,'Paper','pub-link'));if(p.code)meta.append(extLink(p.code,'Code','pub-link'));
+  content.append(title,authors,meta);if(selected&&p.description)content.append(el('p','pub-description',p.description));li.append(content);return li;
+}
+function renderGroup(container,title,papers,selected=false){if(!papers.length)return;if(title)container.append(el('div','pub-group-title',title));const ul=el('ul','pub-list');papers.forEach(p=>ul.append(paperItem(p,selected)));container.append(ul);}
+renderGroup(document.getElementById('view-selected'),'',publications.filter(p=>p.selected!==null).sort((a,b)=>a.selected-b.selected),true);
+topics.forEach(t=>renderGroup(document.getElementById('view-topic'),t,publications.filter(p=>p.topic===t)));
+yearGroups.forEach(y=>renderGroup(document.getElementById('view-year'),y,publications.filter(p=>p.year===y).sort((a,b)=>a.yearOrder-b.yearOrder)));
+document.querySelectorAll('.view-toggle button').forEach(btn => {btn.addEventListener('click',()=>{document.querySelectorAll('.view-toggle button').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn));});document.querySelectorAll('.view-content').forEach(c=>c.classList.toggle('active',c.id==='view-'+btn.dataset.view));});});
+const newsToggle=document.querySelector('.news-toggle');newsToggle.addEventListener('click',()=>{const expanded=newsToggle.getAttribute('aria-expanded')==='true';document.querySelectorAll('.earlier-news').forEach(n=>n.hidden=expanded);newsToggle.setAttribute('aria-expanded',String(!expanded));newsToggle.textContent=expanded?'Show earlier news':'Show less news';});
 </script>
-
 </body>
 </html>
