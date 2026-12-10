@@ -157,13 +157,13 @@ a { color: inherit; text-decoration: none; }
 .sidebar-opportunities { border-top: 1px solid var(--line); padding: 16px 0; }
 .sidebar-opportunities-title { color: var(--accent); font-size: 14px; font-weight: 500; line-height: 1.5; }
 .sidebar-opportunities-detail { color: var(--ink-soft); font-size: 12.5px; line-height: 1.65; margin-top: 5px; }
-.sidebar-cv { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--accent); }
-.sidebar-cv a:hover { text-decoration: underline; }
 .research-list { display: flex; flex-direction: column; gap: 20px; }
 .research-item + .research-item { border-top: 1px solid var(--line-soft); padding-top: 18px; }
 .research-item h3 { font-family: var(--serif); font-size: 17px; font-weight: 500; color: var(--accent); margin-bottom: 5px; line-height: 1.4; }
 .research-item p { font-size: 14px; line-height: 1.75; color: var(--ink-soft); }
 .research-item .research-selected { font-size: 12.5px; color: var(--ink-mute); margin-top: 6px; }
+.research-selected a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.research-selected a:hover { color: var(--accent-soft); }
 .experience-list { gap: 19px; }
 .experience-description { font-size: 13.5px; color: var(--ink-soft); margin-top: 7px; line-height: 1.65; }
 .news-list { max-height: none; overflow: visible; padding-right: 0; }
@@ -176,8 +176,13 @@ a { color: inherit; text-decoration: none; }
 .pub-description { font-size: 12.5px; color: var(--ink-soft); margin-top: 5px; line-height: 1.55; }
 .pub-link { font-size: 12px; }
 @media (max-width: 600px) { .topnav-inner { justify-content: center; padding-left: 10px; padding-right: 10px; } .topnav-links { gap: 13px; flex-wrap: wrap; justify-content: center; } .view-toggle button { padding: 5px 10px; } }
+/* Job-market announcement, matching the original green palette. */
+.job-market { margin-top: 18px; padding: 13px 16px; border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; background: var(--accent-pale); color: var(--ink); font-size: 15px; line-height: 1.65; }
+.job-market strong { color: var(--accent); font-weight: 600; }
+.job-market a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.job-market a:hover { color: var(--accent-soft); }
 </style>
-</meta><!-- Deployment: retain profile.jpg, papers/ and Jiaqi_Ding_CV.pdf in their existing locations. Replace the public CV only after disclosure review. Confirm Patterns acceptance month (Dec 2026) before publishing. Papers with no verified URL in the supplied CV remain plain titles. --></head>
+<!-- Deployment: retain profile.jpg, papers/ and Jiaqi_Ding_CV.pdf in their existing locations. Replace the public CV only after disclosure review. Confirm Patterns acceptance month (Dec 2026) before publishing. Papers with no verified URL in the supplied CV remain plain titles. --></head>
 <body>
 <nav class="topnav">
 <div class="topnav-inner">
@@ -206,21 +211,22 @@ a { color: inherit; text-decoration: none; }
 <a href="Jiaqi_Ding_CV.pdf" rel="noopener noreferrer" target="_blank" title="CV">
 <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" x2="8" y1="13" y2="13"></line><line x1="16" x2="8" y1="17" y2="17"></line></svg>
 </a>
-</div><div class="sidebar-opportunities"><div class="sidebar-opportunities-title">Open to full-time research opportunities</div><div class="sidebar-opportunities-detail">Starting Spring/Summer 2027<br/>Research Scientist · Applied Scientist</div></div><div class="sidebar-cv"><a href="Jiaqi_Ding_CV.pdf" rel="noopener noreferrer" target="_blank">Curriculum Vitae <span aria-hidden="true">↗</span></a></div>
+</div><div class="sidebar-opportunities"><div class="sidebar-opportunities-title">On the job market</div><div class="sidebar-opportunities-detail">Available Summer 2027</div></div>
 </aside>
 <main class="main">
 <div class="section" id="about">
 <h2 class="section-title"><span>About</span><span class="section-title-side">Hi 👋</span></h2>
-<p class="about-text">I am a fifth-year Ph.D. candidate in Computer Science at the <a href="https://www.unc.edu/" rel="noopener noreferrer" target="_blank">University of North Carolina at Chapel Hill</a>, advised by <a href="https://www.acmlab.org/" rel="noopener noreferrer" target="_blank">Prof. Guorong Wu</a>. I expect to graduate in Spring 2027. Previously, I received my M.S. from Tianjin University and my B.S. from Shandong University.</p>
-<p class="about-text">My research lies at the intersection of <strong>machine learning, biological intelligence, and human health</strong>. I am interested in developing principled learning methods for complex structured and temporal data, understanding learning dynamics and memory in artificial systems, and building reliable and personalized AI for scientific and health applications.</p>
-<p class="about-text">My work spans brain-inspired machine learning, representation learning for neural and physiological signals, and cognitively inspired evaluation of AI agent memory. I was also a Research Intern at Samsung Research America, where I worked on wearable sensing, self-supervised learning of physiological signals, and personalized digital health.</p>
-<p class="about-text">I am currently seeking full-time <strong>Research Scientist and Applied Scientist opportunities</strong> starting in Spring/Summer 2027, particularly in machine learning, AI for Health, and AI for Science.</p>
+<p class="about-text">I am a final-year Ph.D. candidate in Computer Science at the <a href="https://www.unc.edu/" rel="noopener noreferrer" target="_blank">University of North Carolina at Chapel Hill</a>, advised by <a href="https://www.acmlab.org/" rel="noopener noreferrer" target="_blank">Prof. Guorong Wu</a>. I expect to graduate in May 2027. </p>
+<p class="about-text">My research lies at the intersection of <strong>machine learning, biological intelligence, and human health</strong>. I develop principled learning methods for complex structured and temporal data, with the goal of understanding learning mechanisms and building reliable AI for science and health.</p>
+<div class="job-market" role="note" aria-label="Job market status">
+  <p><strong>I am on the job market!</strong> I am seeking full-time <strong>Research Scientist and Applied Scientist</strong> positions starting <strong>Summer 2027</strong>, particularly in machine learning, AI for Health, and AI for Science. Feel free to <a href="mailto:jiaqid@cs.unc.edu">reach out</a>!</p>
+</div>
 </div><div class="section" id="research">
 <h2 class="section-title"><span>Research Interests</span></h2>
 <div class="research-list">
-<div class="research-item"><h3>Learning Dynamics and Representation Learning</h3><p>I study how underlying learning mechanisms shape representations in neural networks. My work explores biologically and physically inspired architectures, oscillatory synchronization, graph representation learning, and systematic evaluation of learning dynamics.</p><p class="research-selected">Selected work: BRICK, PDEGNN-Bench, Nature Communications 2025.</p></div>
-<div class="research-item"><h3>AI for Health and Neuroscience</h3><p>I develop machine learning methods for neural and physiological signals, focusing on temporal dynamics, self-supervised representation learning, measurement reliability, and individualized modeling. My research spans functional neuroimaging, wearable sensing, and longitudinal health assessment.</p><p class="research-selected">Selected work: SyncBrain, replicable neuroimaging models, Samsung Digital Health research.</p></div>
-<div class="research-item"><h3>Learning and Memory in AI Agents</h3><p>I draw on cognitive science to understand how artificial agents acquire, retain, and update information over time. My work investigates memory stability–plasticity trade-offs through controlled experimental paradigms and diagnostic evaluation.</p><p class="research-selected">Selected work: MemProbe, EMNLP 2026 Main.</p></div>
+<div class="research-item"><h3>Learning Dynamics and Representation Learning</h3><p>I study how underlying learning mechanisms shape representations in neural networks. My work explores biologically and physically inspired architectures, oscillatory synchronization, graph representation learning, and systematic evaluation of learning dynamics.</p><p class="research-selected">Selected work: <a href="https://openreview.net/forum?id=vZfqDwF09z" rel="noopener noreferrer" target="_blank">BRICK</a>, <a href="https://github.com/jq-ding/PDEGNNBench" rel="noopener noreferrer" target="_blank">PDEGNN-Bench</a>, <a href="https://www.nature.com/articles/s41467-025-64471-2" rel="noopener noreferrer" target="_blank">Nature Communications 2025</a>.</p></div>
+<div class="research-item"><h3>AI for Health and Neuroscience</h3><p>I develop machine learning methods for neural and physiological signals, focusing on temporal dynamics, self-supervised representation learning, measurement reliability, and individualized modeling. My research spans functional neuroimaging, wearable sensing, and longitudinal health assessment.</p><p class="research-selected">Selected work: <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37156" rel="noopener noreferrer" target="_blank">SyncBrain</a>, <a href="https://ieeexplore.ieee.org/abstract/document/11318114" rel="noopener noreferrer" target="_blank">replicable neuroimaging models</a>, Samsung Digital Health research.</p></div>
+<div class="research-item"><h3>Learning and Memory in AI Agents</h3><p>I draw on cognitive science to understand how artificial agents acquire, retain, and update information over time. My work investigates memory stability–plasticity trade-offs through controlled experimental paradigms and diagnostic evaluation.</p><p class="research-selected">Selected work: <a href="https://arxiv.org/abs/2609.30558" rel="noopener noreferrer" target="_blank">MemProbe, EMNLP 2026 Main</a>.</p></div>
 </div></div>
 <div class="section" id="experience"><h2 class="section-title"><span>Research Experience</span></h2><ul class="timeline experience-list">
 <li class="tl-item"><span class="tl-date">May – Nov 2026</span><div class="tl-content"><div class="tl-title">Samsung Research America</div><div class="tl-sub">Research Intern · Digital Health Team</div><p class="experience-description">Worked on self-supervised representation learning for wearable physiological signals, PPG-based health modeling, longitudinal analysis of physiological dynamics, and prospective wearable-based human studies.</p></div></li>
